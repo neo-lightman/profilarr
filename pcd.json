@@ -32,14 +32,14 @@
     "dictionarry": {
       "repo": "https://github.com/Dictionarry-Hub/database",
       "branch": "v2",
-      "sha": "49395e58"
+      "sha": "94270175"
     },
     "dumpstarr": {
       "repo": "https://github.com/Dumpstarr/Database",
       "branch": "stable",
       "sha": "23872902"
     },
-    "synced_at": "2026-12-04 05:37 UTC",
+    "synced_at": "2026-12-05 13:53 UTC",
     "namespaced_custom_formats": 52,
     "namespaced_regular_expressions": 158
   }
